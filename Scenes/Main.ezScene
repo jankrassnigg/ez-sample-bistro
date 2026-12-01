@@ -11,7 +11,7 @@ o
 		s %AssetType{"Scene"}
 		VarArray %Dependencies{}
 		Uuid %DocumentID{u4{13386237491286158623,10419411049637592044}}
-		u4 %Hash{17504554971844379782}
+		u4 %Hash{12548335822853254784}
 		VarArray %MetaInfo{}
 		VarArray %Outputs{}
 		VarArray %PackageDeps
@@ -774,11 +774,12 @@ o
 {
 	Uuid %id{u4{3841262918041013174,4622034245206917609}}
 	s %t{"ezCameraComponent"}
-	u3 %v{10}
+	u3 %v{11}
 	p
 	{
 		b %Active{1}
 		f %Aperture{0x0000803F}
+		s %BlackboardName{""}
 		s %CameraRenderPipeline{""}
 		f %Dimensions{0x00002041}
 		i1 %EditorShortcut{-1}
@@ -1504,6 +1505,21 @@ o
 }
 o
 {
+	Uuid %id{u4{2583869059965906861,5088768637906905941}}
+	s %t{"ezSkyBoxComponent"}
+	u3 %v{4}
+	p
+	{
+		b %Active{1}
+		s %CubeMap{"{ f8ba999b-8234-4b41-a1d5-98bba8221e86 }"}
+		f %ExposureBias{0xD7A360C0}
+		b %InverseTonemap{0}
+		b %UseFog{0}
+		f %VirtualDistance{0x00007A44}
+	}
+}
+o
+{
 	Uuid %id{u4{13709623622943623839,5097685343925170265}}
 	s %t{"ezGameObject"}
 	u3 %v{1}
@@ -1656,6 +1672,36 @@ o
 		{
 			s{"CastShadow"}
 		}
+	}
+}
+o
+{
+	Uuid %id{u4{13786673597432230059,5212307357375953459}}
+	s %t{"ezAtmosphericScatteringComponent"}
+	u3 %v{1}
+	p
+	{
+		b %Active{1}
+		f %AirDensity{0x0000803F}
+		f %AtmosphereHeight{0x0000C842}
+		Color %GroundAlbedo{f{0x9A99993E,0x9A99993E,0x9A99993E,0x0000803F}}
+		f %GroundHeight{0x00007AC4}
+		f %Haze{0xCDCC2841}
+		f %MieAbsorption{0xF853E33E}
+		f %MieAnisotropy{0xCDCC4C3F}
+		f %MieScaleHeight{0x9A99993F}
+		f %MieScattering{0x77BE7F40}
+		Vec3 %OzoneAbsorption{f{0x6666263F,0x9CC4F03F,0x7B14AE3D}}
+		f %PlanetRadius{0x00C0C645}
+		s %Preset{"ezAtmospherePreset::Earth"}
+		f %RayleighScaleHeight{0x00000041}
+		Vec3 %RayleighScattering{f{0xFCA9B940,0x91ED5841,0x66660442}}
+		b %SetLightColor{1}
+		f %SunDiscIntensity{0x00004040}
+		Angle %SunDiscSize{f{0x35FA8E3C}}
+		f %SunIntensity{0x0000A041}
+		b %UseFog{0}
+		f %VirtualDistance{0x00007A44}
 	}
 }
 o
@@ -1952,6 +1998,32 @@ o
 }
 o
 {
+	Uuid %id{u4{16468540471093050271,5385560785796647351}}
+	s %t{"ezGameObject"}
+	u3 %v{1}
+	p
+	{
+		b %Active{0}
+		VarArray %Children{}
+		VarArray %Components
+		{
+			Uuid{u4{2583869059965906861,5088768637906905941}}
+		}
+		s %GlobalKey{""}
+		Vec3 %LocalPosition{f{0,0,0}}
+		Quat %LocalRotation{f{0,0,0,0x0000803F}}
+		Vec3 %LocalScaling{f{0x0000803F,0x0000803F,0x0000803F}}
+		f %LocalUniformScaling{0x0000803F}
+		s %Mode{"ezObjectMode::Automatic"}
+		s %Name{""}
+		VarArray %Tags
+		{
+			s{"CastShadow"}
+		}
+	}
+}
+o
+{
 	Uuid %id{u4{16001340869599829640,5392921602717770057}}
 	s %t{"ezGameObject"}
 	u3 %v{1}
@@ -1999,6 +2071,34 @@ o
 		{
 			s{"CastShadow"}
 		}
+	}
+}
+o
+{
+	Uuid %id{u4{8497139466713204158,5408507163860554898}}
+	s %t{"ezDirectionalLightComponent"}
+	u3 %v{5}
+	p
+	{
+		b %Active{1}
+		b %CastShadows{0}
+		f %ConstantBias{0xCDCCCC3D}
+		ColorGamma %EffectiveColor{u1{255,255,255,255}}
+		f %FadeOutStart{0xCDCC4C3F}
+		f %Intensity{0x00002041}
+		ColorGamma %LightColor{u1{255,255,255,255}}
+		f %MinShadowRange{0x00004842}
+		f %NearPlaneOffset{0x0000C842}
+		u3 %NumCascades{2}
+		f %PenumbraSize{0xCDCC4C3D}
+		b %ScreenSpaceShadows{0}
+		f %SlopeBias{0x0000803E}
+		Angle %SourceAngle{f{0}}
+		f %SpecularMultiplier{0x0000803F}
+		f %SplitModeWeight{0x3333333F}
+		u3 %Temperature{6550}
+		b %TransparentShadows{0}
+		b %UseColorTemperature{0}
 	}
 }
 o
@@ -3263,6 +3363,7 @@ o
 			Uuid{u4{1866136500538347547,10141931574770227060}}
 			Uuid{u4{9677081119558421277,9841703183365653013}}
 			Uuid{u4{12448742776165912744,5708033100947819115}}
+			Uuid{u4{16468540471093050271,5385560785796647351}}
 		}
 		VarArray %Components{}
 		s %GlobalKey{""}
@@ -3306,21 +3407,6 @@ o
 		u3 %Temperature{6646}
 		b %TransparentShadows{0}
 		b %UseColorTemperature{1}
-	}
-}
-o
-{
-	Uuid %id{u4{1544633151436358735,9786563206470296829}}
-	s %t{"ezSkyBoxComponent"}
-	u3 %v{4}
-	p
-	{
-		b %Active{1}
-		s %CubeMap{"{ f8ba999b-8234-4b41-a1d5-98bba8221e86 }"}
-		f %ExposureBias{0xA4704DC0}
-		b %InverseTonemap{0}
-		b %UseFog{0}
-		f %VirtualDistance{0x00007A44}
 	}
 }
 o
@@ -3473,11 +3559,12 @@ o
 {
 	Uuid %id{u4{11433844659444962090,10133333175530641205}}
 	s %t{"ezCameraComponent"}
-	u3 %v{10}
+	u3 %v{11}
 	p
 	{
 		b %Active{1}
 		f %Aperture{0x0000803F}
+		s %BlackboardName{""}
 		s %CameraRenderPipeline{""}
 		f %Dimensions{0x00002041}
 		i1 %EditorShortcut{1}
@@ -3508,11 +3595,12 @@ o
 		VarArray %Children{}
 		VarArray %Components
 		{
-			Uuid{u4{1544633151436358735,9786563206470296829}}
+			Uuid{u4{13786673597432230059,5212307357375953459}}
+			Uuid{u4{8497139466713204158,5408507163860554898}}
 		}
 		s %GlobalKey{""}
-		Vec3 %LocalPosition{f{0,0,0x3433B3BF}}
-		Quat %LocalRotation{f{0,0,0xEA4677BF,0xEF83843E}}
+		Vec3 %LocalPosition{f{0x000000BF,0x0000B040,0x66662640}}
+		Quat %LocalRotation{f{0x456A7DBC,0x88C8893C,0x2CF38DBE,0x1DE5753F}}
 		Vec3 %LocalScaling{f{0x0000803F,0x0000803F,0x0000803F}}
 		f %LocalUniformScaling{0x0000803F}
 		s %Mode{"ezObjectMode::Automatic"}
@@ -3590,7 +3678,7 @@ o
 			s{"SkyLight"}
 		}
 		f %NearPlane{0}
-		s %ReflectionProbeMode{"ezReflectionProbeMode::Dynamic"}
+		s %ReflectionProbeMode{"ezReflectionProbeMode::Static"}
 		b %ShowDebugInfo{0}
 		b %ShowMipMaps{0}
 		f %SpecularIntensity{0x0000803F}
@@ -6639,6 +6727,23 @@ Types
 {
 o
 {
+	Uuid %id{u4{3572367184809378048,548401515971532970}}
+	s %t{"ezReflectedTypeDescriptor"}
+	u3 %v{1}
+	p
+	{
+		VarArray %Attributes{}
+		s %Flags{"ezTypeFlags::IsEnum|ezTypeFlags::Minimal"}
+		VarArray %Functions{}
+		s %ParentTypeName{"ezEnumBase"}
+		s %PluginName{"Static"}
+		VarArray %Properties{}
+		s %TypeName{"ezAtmospherePreset"}
+		u3 %TypeVersion{1}
+	}
+}
+o
+{
 	Uuid %id{u4{18145823255500990886,658922949661762930}}
 	s %t{"ezReflectedTypeDescriptor"}
 	u3 %v{1}
@@ -6962,6 +7067,23 @@ o
 }
 o
 {
+	Uuid %id{u4{14561188410025902030,6776644216668443091}}
+	s %t{"ezReflectedTypeDescriptor"}
+	u3 %v{1}
+	p
+	{
+		VarArray %Attributes{}
+		s %Flags{"ezTypeFlags::Class|ezTypeFlags::Minimal"}
+		VarArray %Functions{}
+		s %ParentTypeName{"ezVisualizerAttribute"}
+		s %PluginName{"Static"}
+		VarArray %Properties{}
+		s %TypeName{"ezDirectionalLightVisualizerAttribute"}
+		u3 %TypeVersion{1}
+	}
+}
+o
+{
 	Uuid %id{u4{13649880205026559927,7297274558339895637}}
 	s %t{"ezReflectedTypeDescriptor"}
 	u3 %v{1}
@@ -7144,7 +7266,7 @@ o
 		s %PluginName{"Static"}
 		VarArray %Properties{}
 		s %TypeName{"ezCameraComponent"}
-		u3 %TypeVersion{10}
+		u3 %TypeVersion{11}
 	}
 }
 o
@@ -7162,6 +7284,23 @@ o
 		VarArray %Properties{}
 		s %TypeName{"ezCameraVisualizerAttribute"}
 		u3 %TypeVersion{1}
+	}
+}
+o
+{
+	Uuid %id{u4{14619222012368174598,9914418461412086272}}
+	s %t{"ezReflectedTypeDescriptor"}
+	u3 %v{1}
+	p
+	{
+		VarArray %Attributes{}
+		s %Flags{"ezTypeFlags::Class|ezTypeFlags::Minimal"}
+		VarArray %Functions{}
+		s %ParentTypeName{"ezLightComponent"}
+		s %PluginName{"Static"}
+		VarArray %Properties{}
+		s %TypeName{"ezDirectionalLightComponent"}
+		u3 %TypeVersion{5}
 	}
 }
 o
@@ -7467,6 +7606,23 @@ o
 		s %PluginName{"Static"}
 		VarArray %Properties{}
 		s %TypeName{"ezEnumBase"}
+		u3 %TypeVersion{1}
+	}
+}
+o
+{
+	Uuid %id{u4{10812584135982038106,15202679513754217632}}
+	s %t{"ezReflectedTypeDescriptor"}
+	u3 %v{1}
+	p
+	{
+		VarArray %Attributes{}
+		s %Flags{"ezTypeFlags::Class|ezTypeFlags::Minimal"}
+		VarArray %Functions{}
+		s %ParentTypeName{"ezRenderComponent"}
+		s %PluginName{"Static"}
+		VarArray %Properties{}
+		s %TypeName{"ezAtmosphericScatteringComponent"}
 		u3 %TypeVersion{1}
 	}
 }
